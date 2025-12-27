@@ -1,0 +1,21 @@
+{
+  "model": "Tabular NN",
+  "accuracy": 0.5649175412293853,
+  "auc_roc": 0.4972431055215467,
+  "precision_healthy": 0.5981468225562714,
+  "recall_healthy": 0.8358432898027229,
+  "f1_healthy": 0.6972949166685983,
+  "precision_cancer": 0.39330457999589236,
+  "recall_cancer": 0.15931780366056572,
+  "f1_cancer": 0.2267748238498431,
+  "confusion_matrix": [
+    [
+      15041,
+      2954
+    ],
+    [
+      10105,
+      1915
+    ]
+  ]
+}

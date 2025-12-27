@@ -1,0 +1,21 @@
+{
+  "model": "XGBoost",
+  "accuracy": 0.5075129102115609,
+  "auc_roc": 0.4976823313371851,
+  "precision_healthy": 0.600942507068803,
+  "recall_healthy": 0.5314809669352598,
+  "f1_healthy": 0.5640813919197877,
+  "precision_cancer": 0.40205673758865246,
+  "recall_cancer": 0.471630615640599,
+  "f1_cancer": 0.43407350689127105,
+  "confusion_matrix": [
+    [
+      9564,
+      8431
+    ],
+    [
+      6351,
+      5669
+    ]
+  ]
+}

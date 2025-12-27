@@ -1,0 +1,39 @@
+Dataset Shape: (200100, 34)
+Memory Usage: 128.32 MB
+
+Column Types:
+Timestamp                  object
+Age                       float64
+BMI                       float64
+Comorbidity                 int64
+Symptom                     int64
+CA125                     float64
+CancerStage                 int64
+Histopathology             object
+PreviousTreatment           int64
+MenstrualHistory           object
+Ethnicity                  object
+Smoking                     int64
+Alcohol                     int64
+Residence                  object
+SocioeconomicStatus        object
+BRCA_Mutation               int64
+GeneExpression            float64
+SNP_Status                  int64
+DNAMethylation            float64
+miRNA                     float64
+TumorSize                 float64
+TumorLocation              object
+EnhancementPattern        float64
+RadiomicTexture           float64
+RadiomicIntensity         float64
+RadiomicShape             float64
+DopplerVelocity           float64
+Parity                      int64
+OralContraceptives          int64
+HormoneTherapy              int64
+MenarcheAge               float64
+MenopauseAge              float64
+RiskLabel                   int64
+ProgressionProbability    float64
+dtype: object

@@ -1,0 +1,7 @@
+PREPROCESSING RECOMMENDATIONS
+================================================================================
+
+- No missing values to handle
+- No duplicates to remove
+- HANDLE 5 features with >10% outliers (cap using IQR method)
+- CONSIDER REMOVING 26 features with correlation < 0.05

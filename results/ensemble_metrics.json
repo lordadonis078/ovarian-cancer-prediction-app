@@ -1,0 +1,21 @@
+{
+  "model": "Ensemble",
+  "accuracy": 0.5224054639346993,
+  "auc_roc": 0.4974747191283953,
+  "precision_healthy": 0.5996189439303212,
+  "recall_healthy": 0.612114476243401,
+  "f1_healthy": 0.6058022824144095,
+  "precision_cancer": 0.40060111635895235,
+  "recall_cancer": 0.38810316139767054,
+  "f1_cancer": 0.39425311641664906,
+  "confusion_matrix": [
+    [
+      11015,
+      6980
+    ],
+    [
+      7355,
+      4665
+    ]
+  ]
+}
